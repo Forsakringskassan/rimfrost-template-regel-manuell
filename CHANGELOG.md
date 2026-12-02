@@ -2,6 +2,33 @@
 
 Changelog of rimfrost-template-regel-manuell.
 
+## 1.3.0 (2026-12-02)
+
+### Features
+
+-  bump rimfrost-framework-regel-manuell to 1.7.0 and add V005 migration ([c7079](https://github.com/Forsakringskassan/rimfrost-template-regel-manuell/commit/c7079731e751a52) Ulf Slunga)  
+
+### Bug Fixes
+
+-  Bump rimfrost-framework-regel-manuell version to 1.6.4 ([5c84e](https://github.com/Forsakringskassan/rimfrost-template-regel-manuell/commit/5c84e19d2da7dd2) Lars Persson)  
+
+### Dependency updates
+
+- update forsakringskassan/rimfrost-framework-regel action to v1.7.0 ([24cdb](https://github.com/Forsakringskassan/rimfrost-template-regel-manuell/commit/24cdb71b793bab2) renovate[bot])  
+- update dependency org.awaitility:awaitility to v4.4.0 ([fa2ab](https://github.com/Forsakringskassan/rimfrost-template-regel-manuell/commit/fa2abeb85108547) renovate[bot])  
+- update forsakringskassan/rimfrost-framework-regel action to v1.6.2 ([0789c](https://github.com/Forsakringskassan/rimfrost-template-regel-manuell/commit/0789c083c61b893) renovate[bot])  
+- update forsakringskassan/.github digest to 1c8b290 ([cd37a](https://github.com/Forsakringskassan/rimfrost-template-regel-manuell/commit/cd37aa8ef6e5ba8) renovate[bot])  
+### Other changes
+
+**Update src/main/resources/db/migration/V005__add_handlaggning_instance_base_url_common_data_table.sql**
+
+* Co-authored-by: larpersso &lt;254442132+larpersso@users.noreply.github.com&gt; 
+
+[f101e](https://github.com/Forsakringskassan/rimfrost-template-regel-manuell/commit/f101e83436c8a22) Ulf Slunga *2026-12-02 09:11:30*
+
+
+## rimfrost-1_3 (2026-11-23)
+
 ## 1.2.0 (2026-11-23)
 
 ### Features
